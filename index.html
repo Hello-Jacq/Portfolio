@@ -3,10 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Jacqueline Williams | Solutions Engineering Portfolio</title>
-  <meta name="description" content="Jacqueline Williams brings client discovery, construction project delivery and full-stack development to solutions engineering.">
+  <title>Jacqueline Williams | Portfolio</title>
+  <meta name="description" content="Explore Jacqueline Williams’s work in web development, B2B sales and architecture, engineering and construction project delivery.">
+  <link rel="preload" href="assets/fonts/playfair-display-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/playfair-display-latin-700-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/source-sans-3-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
-  <script src="navigation.js" defer></script>
+  <script src="site.js" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
@@ -20,66 +23,210 @@
   <main id="main" tabindex="-1">
     <section class="hero wrap" aria-labelledby="intro">
       <div class="fold" aria-hidden="true"></div>
-      <h1 id="intro">From client<br>conversations to<br><em>working software</em></h1>
-      <p class="position">Solutions Engineer</p>
-      <p class="lead">I’ve worked with clients, managed construction projects and built web apps. I like figuring out what someone needs and making it work.</p>
-      <a class="button" href="#work">Explore my work <span aria-hidden="true">→</span></a>
+      <h1 id="intro">Ask<br>Listen<br><em>Provide Value</em></h1>
+      <p class="position">Web Development · B2B Sales · AEC Project Delivery</p>
+      <p class="lead">I like working on projects that make meaningful impacts in our digital and built environments.</p>
+      <p class="lead invitation">If you do too, let’s connect and possibly work together.</p>
+      <div class="hero-actions">
+        <a class="button" href="#contact">Contact</a>
+        <a class="button" href="#work">Featured Work</a>
+      </div>
     </section>
     <section class="wrap section" aria-labelledby="journey">
-      <h2 id="journey">My career journey</h2>
-      <p class="subtitle">From the job site to JavaScript</p>
-      <p class="intro-copy">On a job site, I learned to ask what could hold up the work. In sales, I learned to ask what the client wanted to change. I bring both questions into the software I build.</p>
-      <ol class="journey">
+      <h2 id="journey">Career Journey</h2>
+      <p class="subtitle">Construction, client discovery, and software development</p>
+      <p class="intro-copy">Excited to serve the AEC industry from the job site to JavaScript.</p>
+      <ol class="journey" role="list">
         <li>
           <svg viewBox="0 0 64 48" aria-hidden="true"><path d="M9 34c0-11 6-21 17-24m12 0c10 3 17 13 17 24M25 23l2-15h10l2 15M7 33c14 5 36 5 50 0l2 6c-16 7-38 7-54 0z"/></svg>
-          <div><h3>Construction</h3><p>I coordinated consultants and contractors and kept owners informed as work progressed.</p></div>
+          <div><h3>AEC</h3><p>Managed resources and expectations. Coordinated multiple stakeholders.</p></div>
         </li>
         <li>
           <svg viewBox="0 0 64 48" aria-hidden="true"><path d="M33 28H20l-9 7 2-9C1 19 5 5 20 5h10c8 0 13 4 14 10M39 16h8c14 0 17 15 7 21l2 8-10-6h-7c-17 0-17-23 0-23z"/></svg>
-          <div><h3>Client discovery</h3><p>I ask how people work today, where they get stuck and what a better outcome would look like.</p></div>
+          <div><h3>Client Discovery</h3><p>Listened to client needs and delivered tailored solutions.</p></div>
         </li>
         <li>
           <svg viewBox="0 0 64 48" aria-hidden="true"><rect x="8" y="4" width="48" height="33" rx="3"/><path d="M3 39h58l-3 5H6zM24 15l-6 5 6 5m16-10 6 5-6 5m-6-13-4 16"/></svg>
-          <div><h3>Software development</h3><p>I use JavaScript, APIs and accessible interfaces to turn a set of requirements into something people can try.</p></div>
+          <div><h3>Software Development</h3><p>Built and tested responsive websites and used JavaScript and public APIs to turn card data into playable browser games.</p></div>
         </li>
       </ol>
+      <section class="skills" aria-labelledby="skills-heading">
+        <h3 class="label" id="skills-heading">Skills</h3>
+        <p>Select a skill to see what it does and where it was used.</p>
+        <div class="skill-buttons">
+          <details name="portfolio-skills">
+            <summary>JavaScript</summary>
+            <div class="skill-note">
+              <p>Makes websites interactive.</p>
+              <p><strong>Used:</strong> All Except Fridays game logic, rounds and scoring.</p>
+            </div>
+          </details>
+          <details name="portfolio-skills">
+            <summary>HTML &amp; CSS</summary>
+            <div class="skill-note">
+              <p>Structure and style web pages.</p>
+              <p><strong>Used:</strong> Responsive pages for Universally Designed and All Except Fridays.</p>
+            </div>
+          </details>
+          <details name="portfolio-skills">
+            <summary>REST APIs</summary>
+            <div class="skill-note">
+              <p>Let software request and exchange data over the web.</p>
+              <p><strong>Used:</strong> Public card data in both All Except Fridays games and Task API coursework at NSCC.</p>
+            </div>
+          </details>
+          <details name="portfolio-skills">
+            <summary>Node.js &amp; Express</summary>
+            <div class="skill-note">
+              <p>Run JavaScript on a server and define web routes.</p>
+              <p><strong>Used:</strong> NSCC Task API coursework and route-handling exercises.</p>
+            </div>
+          </details>
+          <details name="portfolio-skills">
+            <summary>SQL &amp; SQLite</summary>
+            <div class="skill-note">
+              <p>Query and store data in a relational database.</p>
+              <p><strong>Used:</strong> NSCC database exercises using SQLite.</p>
+            </div>
+          </details>
+          <details name="portfolio-skills">
+            <summary>Git &amp; GitHub</summary>
+            <div class="skill-note">
+              <p>Track code changes and host repositories.</p>
+              <p><strong>Used:</strong> NSCC web development projects in GitHub Codespaces.</p>
+            </div>
+          </details>
+          <details name="portfolio-skills">
+            <summary>Accessibility</summary>
+            <div class="skill-note">
+              <p>Makes websites and physical spaces easier for people with disabilities to use.</p>
+              <p><strong>Used:</strong> RHFAC (Rick Hansen Foundation Accessibility Certified) professional. Created an accessible website for my company, Universally Designed Inc.</p>
+            </div>
+          </details>
+          <details name="portfolio-skills">
+            <summary>Design Tools</summary>
+            <div class="skill-note">
+              <p>Create layouts, visual assets and interface designs.</p>
+              <p><strong>Used:</strong> Adobe InDesign for architecture proposals, Canva in entrepreneurial endeavours, and Figma for NSCC web development.</p>
+            </div>
+          </details>
+          <details name="portfolio-skills">
+            <summary>Estimating</summary>
+            <div class="skill-note">
+              <p>Measures quantities from drawings and uses them to price construction work.</p>
+              <p><strong>Used:</strong> Bluebeam and PlanSwift for roofing and cladding takeoffs and estimates.</p>
+            </div>
+          </details>
+          <details name="portfolio-skills">
+            <summary>Proposal Writing</summary>
+            <div class="skill-note">
+              <p>Explains scope, qualifications and approach in a bid.</p>
+              <p><strong>Used:</strong> Prime architectural firm proposals with a win rate over 50%, founder proposals, and bids on government and private contracts as a project manager.</p>
+            </div>
+          </details>
+          <details name="portfolio-skills">
+            <summary>Construction Project Management</summary>
+            <div class="skill-note">
+              <p>Coordinates scope, schedules and teams through construction.</p>
+              <p><strong>Used:</strong> During the build of a 90-unit building in Halifax, as the owner’s representative during a 47-unit fire restoration, and in roles with roofing and cladding companies.</p>
+            </div>
+          </details>
+          <details name="portfolio-skills">
+            <summary>Presentations</summary>
+            <div class="skill-note">
+              <p>Explains ideas or technical information to an audience.</p>
+              <p><strong>Used:</strong> Lunch and Learns as a business development representative and as a competitor in pitch competitions. Won 2 pitch competitions.</p>
+            </div>
+          </details>
+          <details name="portfolio-skills">
+            <summary>Business Development</summary>
+            <div class="skill-note">
+              <p>Builds client relationships by listening and understanding what clients need.</p>
+              <p><strong>Used:</strong> Client discovery in B2B business development roles and entrepreneurial endeavours.</p>
+              <p><strong>Tools used:</strong> Apollo, LinkedIn</p>
+            </div>
+          </details>
+          <details name="portfolio-skills">
+            <summary>Microsoft Office</summary>
+            <div class="skill-note">
+              <p>Tools for documents, spreadsheets and presentations.</p>
+              <p><strong>Used:</strong> Office roles.</p>
+            </div>
+          </details>
+          <details name="portfolio-skills">
+            <summary>Specifications</summary>
+            <div class="skill-note">
+              <p>Define product, material and installation requirements in writing.</p>
+              <p><strong>Used:</strong> As an assistant specification writer and as the founder of a documentation company.</p>
+            </div>
+          </details>
+          <details name="portfolio-skills">
+            <summary>Data Analytics</summary>
+            <div class="skill-note">
+              <p>Examines and interprets data to answer questions and support decisions.</p>
+              <p><strong>Used:</strong> Digital Nova Scotia Data Analytics program taught Tableau, SQL, Python, VS Code, and Jupyter.</p>
+            </div>
+          </details>
+          <details name="portfolio-skills">
+            <summary>AI</summary>
+            <div class="skill-note">
+              <p>Uses systems that can assist with tasks such as analysing information or generating content.</p>
+              <p><strong>Used:</strong> Self-taught and AI for Export Bootcamp at St. Francis Xavier University.</p>
+            </div>
+          </details>
+          <details name="portfolio-skills">
+            <summary>Communications</summary>
+            <div class="skill-note">
+              <p>Shares information and coordinates with clients and teams.</p>
+              <p><strong>Tools:</strong> Slack, Microsoft Teams, email, Zoom, cold-calling and inbound calls</p>
+            </div>
+          </details>
+          <details name="portfolio-skills">
+            <summary>Entrepreneurship</summary>
+            <div class="skill-note">
+              <p>Develops business ideas and brings them to market.</p>
+              <p><strong>Used:</strong> Accelerators through Propel, Dalhousie and CEED, and entrepreneurial endeavours.</p>
+            </div>
+          </details>
+        </div>
+      </section>
     </section>
     <section id="work" class="wrap section" aria-labelledby="work-heading">
-      <h2 class="rule-label" id="work-heading">Selected work</h2>
+      <h2 class="rule-label" id="work-heading">Featured Work</h2>
       <article class="project">
         <img src="assets/universally-designed.webp" width="1280" height="800" alt="Universally Designed homepage with its lighthouse logo and civic entrance." loading="lazy">
-        <div><h3>Universally Designed</h3><p class="subtitle">Accessibility online and on-site</p>
-          <p>I founded Universally Designed to help organizations think about the whole visit, from finding information online to arriving at the door.</p>
-          <p class="role">Founder</p><ul class="tags"><li>Accessibility</li><li>Web design</li><li>RHFAC Professional</li></ul>
+        <div><h3>Universally Designed</h3><p class="subtitle">A clearer path to accessibility services</p>
+          <p>The Universally Designed website helps visitors compare digital and built-environment accessibility services, find funding resources and send an inquiry.</p>
+          <p class="role">Founder</p><ul class="tags" role="list"><li>Accessibility</li><li>Web design</li><li>RHFAC Professional</li></ul>
         </div>
       </article>
       <article class="project">
         <img src="assets/all-except-fridays.webp" width="1280" height="800" alt="All Except Fridays homepage with stained glass depicting the five Magic colours." loading="lazy">
-        <div><h3>All Except Fridays</h3><p class="subtitle">Two games for Magic fans</p>
-          <p>I built <i>What’s the Flavor?</i> and <i>Trouble with Tokens</i> using JavaScript and card APIs. Players match flavour text to cards and work out what their mana can buy.</p>
-          <p class="role">Developer</p><ul class="tags"><li>JavaScript</li><li>APIs</li><li>Game logic</li></ul>
+        <div><h3>All Except Fridays</h3><p class="subtitle">Two browser games powered by card data</p>
+          <p>Separate public APIs provide the card data for two JavaScript games. Players match flavour text to a card or decide which cards can create tokens with a given mana pool, then get feedback on each round.</p>
+          <p class="role">Developer</p><ul class="tags" role="list"><li>JavaScript</li><li>APIs</li><li>Game logic</li></ul>
         </div>
       </article>
       <article class="project">
         <img src="assets/harbourshore.webp" width="1400" height="700" alt="White construction hard hat resting on architectural drawings." loading="lazy">
-        <div><h3>Harbourshore</h3><p class="subtitle">A 47-unit fire restoration</p>
-          <p>I represented the owner during a residential fire restoration. I coordinated with consultants and contractors and kept the owner up to date on decisions affecting the work.</p>
-          <p class="role">Owner’s representative</p><ul class="tags"><li>Project management</li><li>Construction</li></ul>
+        <div><h3>Harbourshore</h3><p class="subtitle">Owner’s representative on a 47-unit fire restoration</p>
+          <p>Coordinated consultants and contractors and worked with the senior management team of a 200+ apartment complex during a restoration valued at more than $2 million. Additional projects were also completed including (at the time) the largest fibre-op multi-residential job east of Montreal, paving, website design coordination, along with scheduled maintenance.</p>
+          <p class="role">Project Management</p><ul class="tags" role="list"><li>Project management</li><li>Construction</li></ul>
         </div>
       </article>
     </section>
     <section id="about" class="wrap section" aria-labelledby="about-heading">
       <h2 class="rule-label" id="about-heading">About</h2>
       <div class="about-grid">
-        <p class="statement">I bring <em>business, technical and construction</em> experience to the same conversation.</p>
-        <div><p>I’m based in Halifax, Nova Scotia. What draws me to solutions engineering is the opportunity to listen to a client, understand what they would find to be the most valuable outcome, and then, set clear path to success and execute on it for them. </p>
-          <h3 class="label">Education</h3><ul class="education"><li>Bachelor of Commerce</li><li>Architectural Engineering Technician diploma, NSCC</li><li>Full-Stack Application Development, NSCC · In progress</li></ul>
+        <p class="statement">Experience across <em>digital development, business development and construction</em>.</p>
+        <div><p>Based in Halifax, Nova Scotia. Currently studying Full-Stack Application Development at NSCC, with a background in commerce, architectural engineering technology and accessibility.</p>
+          <h3 class="label">Featured Education</h3><ul class="education"><li>Bachelor of Commerce, SMU</li><li>Architectural Engineering Technician diploma, NSCC</li><li>Full-Stack Application Development, NSCC · In progress</li><li>Data Analyst, Digital Nova Scotia</li><li>Tech Sales, Uvaro</li></ul>
         </div>
       </div>
     </section>
   </main>
   <footer id="contact"><div class="wrap contact">
-    <div><h2>Let’s talk</h2><p>Have a role, project or question in mind? I’d love to hear from you.</p></div>
+    <div><h2>Let’s talk</h2><p>Get in touch about roles or projects.</p></div>
     <a href="mailto:jacquelinegvwilliams@gmail.com">jacquelinegvwilliams@gmail.com <span aria-hidden="true">↗</span></a>
   </div></footer>
 </body>
